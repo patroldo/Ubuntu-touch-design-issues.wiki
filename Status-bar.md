@@ -30,4 +30,4 @@ And about opened status bar window(i mean a window, which opens, when u slide fr
 
 As a conclustion, i want to say thanks to all community of Halium and Ubuntu TOuch, and special thanks to Erfan Abdi and TheKit, who support and helps us to port ubuntu touch to different devices.
 
-P.S. Sorry for quality of images, i'm pretty new in editing images, but i'm trying my best :)
+P.S. Sorry for quality of images, i'm pretty new in editing images :)
